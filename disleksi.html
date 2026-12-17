@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Disleksi Etkinlikleri | Gelişim Kılavuzu</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>
+      <h1>Gelişim Kılavuzu</h1>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">
+      Görünüm:
+      <button id="btnKucult">A-</button>
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">
+
+      <section>
+        <h2>Disleksi Etkinlikleri</h2>
+        <p>Acele etme, yanlış yapmak serbest! Her sorunun yanında doğru cevabı göreceksin. Bu etkinlikler tanı koymaz, sadece alıştırma içindir.</p>
+      </section>
+
+      <article>
+        <h2>Etkinlik 1: b mi d mi?</h2>
+        <p>Kelimedeki eksik harfi seç.</p>
+        <p><small>Amaç: Ayna görüntüsü gibi birbirine benzeyen harfleri (b ve d) ayırt etmeyi çalışmak.</small></p>
+        <ol data-grup="disleksi">
+          <li data-dogru="b">_alık <button>b</button> <button>d</button> <span></span></li>
+          <li data-dogru="d">_ondurma <button>b</button> <button>d</button> <span></span></li>
+          <li data-dogru="b">_ebek <button>b</button> <button>d</button> <span></span></li>
+          <li data-dogru="d">_ağ <button>b</button> <button>d</button> <span></span></li>
+          <li data-dogru="b">_ulut <button>b</button> <button>d</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 2: m mi n mi?</h2>
+        <p>Kelimedeki eksik harfi seç.</p>
+        <p><small>Amaç: Şekli birbirine yakın olan başka bir harf çiftini (m ve n) ayırt etmeyi çalışmak.</small></p>
+        <ol data-grup="disleksi">
+          <li data-dogru="m">_asa <button>m</button> <button>n</button> <span></span></li>
+          <li data-dogru="n">_ar <button>m</button> <button>n</button> <span></span></li>
+          <li data-dogru="n">_umara <button>m</button> <button>n</button> <span></span></li>
+          <li data-dogru="m">_ilyon <button>m</button> <button>n</button> <span></span></li>
+          <li data-dogru="n">_ane <button>m</button> <button>n</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 3: Heceleri birleştir</h2>
+        <p>Hecelerden oluşan doğru kelimeyi seç.</p>
+        <p><small>Amaç: Heceleri birleştirerek kelimeyi okumayı çalışmak.</small></p>
+        <ol data-grup="disleksi">
+          <li data-dogru="masa">ma - sa <button>masa</button> <button>mesa</button> <button>maza</button> <span></span></li>
+          <li data-dogru="kalem">ka - lem <button>kalem</button> <button>kelem</button> <button>kalım</button> <span></span></li>
+          <li data-dogru="okul">o - kul <button>okul</button> <button>akul</button> <button>okal</button> <span></span></li>
+          <li data-dogru="çanta">çan - ta <button>çanta</button> <button>çonta</button> <button>çante</button> <span></span></li>
+          <li data-dogru="kitap">ki - tap <button>kitap</button> <button>kutap</button> <button>kitop</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 4: Doğru yazılmış kelimeyi bul</h2>
+        <p>Harfleri yerli yerinde olan kelimeyi seç.</p>
+        <p><small>Amaç: Harf sırasını fark etmeyi ve kelimelerin doğru yazılışına dikkat etmeyi çalışmak.</small></p>
+        <ol data-grup="disleksi">
+          <li data-dogru="kitap">Hangisi doğru? <button>ktiap</button> <button>kitap</button> <button>kiatp</button> <span></span></li>
+          <li data-dogru="okul">Hangisi doğru? <button>okul</button> <button>oukl</button> <button>oklu</button> <span></span></li>
+          <li data-dogru="masa">Hangisi doğru? <button>msaa</button> <button>maas</button> <button>masa</button> <span></span></li>
+          <li data-dogru="kalem">Hangisi doğru? <button>kaelm</button> <button>kalem</button> <button>klaem</button> <span></span></li>
+          <li data-dogru="çanta">Hangisi doğru? <button>çanta</button> <button>çatna</button> <button>çnata</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 5: Hangi sesle başlıyor?</h2>
+        <p>Verilen sesle başlayan kelimeyi seç.</p>
+        <p><small>Amaç: Kelimelerin ilk sesini fark etmeyi (ses farkındalığı) çalışmak.</small></p>
+        <ol data-grup="disleksi">
+          <li data-dogru="masa">'m' sesiyle başlayan hangisi? <button>masa</button> <button>kapı</button> <button>elma</button> <span></span></li>
+          <li data-dogru="kedi">'k' sesiyle başlayan hangisi? <button>ayı</button> <button>kedi</button> <button>su</button> <span></span></li>
+          <li data-dogru="su">'s' sesiyle başlayan hangisi? <button>kuş</button> <button>ev</button> <button>su</button> <span></span></li>
+          <li data-dogru="at">'a' sesiyle başlayan hangisi? <button>ev</button> <button>at</button> <button>top</button> <span></span></li>
+          <li data-dogru="top">'t' sesiyle başlayan hangisi? <button>göl</button> <button>yol</button> <button>top</button> <span></span></li>
+        </ol>
+      </article>
+
+      <p><a href="bilgi.html">Disleksi hakkında bilgi</a> | <a href="risk.html">Risk değerlendirmesi</a></p>
+    </main>
+
+    <footer>
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hakkımızda | Gelişim Kılavuzu</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>
+      <h1>Gelişim Kılavuzu</h1>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">
+      Görünüm:
+      <button id="btnKucult">A-</button>
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">
+
+      <section>
+        <h2>Hakkımızda</h2>
+        <p>Gelişim Kılavuzu, disleksi ve diskalkuli alanlarında öğrenmeyi desteklemek için hazırlanan erişilebilir bir web platformudur. Proje, OYG103 JavaScript Uygulamaları dersi kapsamında geliştirilmektedir.</p>
+      </section>
+
+      <section>
+        <h2>Ben Kimim?</h2>
+        <p>Merhaba, ben Miraysu Berrak Alver. İstanbul Gelişim Üniversitesi'nde ön yüz yazılım geliştirme eğitimi alıyorum.Bu siteyi OYG103 JavaScript Uygulamaları dersi kapsamında hazırladım.Projedeki amacım, disleksi veya diskalkuli sahibi çocukların ve ailelerinin, çevresinin ihtiyaç duyduğu bilgiye ve etkinliklere kolayca ulaşabilmesi.</p>
+      </section>
+
+      <section>
+        <h2>Proje Ekibi</h2>
+        <ul>
+          <li>Proje yürütücüsü: Miraysu Berrak Alver</li>
+          <li>Danışman: Öğr. Gör. Çisem Yaşar</li>
+          <li>Veri Seti: Kaggle'da paylaşılan "Predicting Risk of Dyslexia - PLOS ONE" veri seti</li>
+        </ul>
+        <p>Bu proje şu an tek kişilik bir öğrenci çalışmasıdır...</p>
+      </section>
+
+      <section>
+        <h2>İlkelerimiz</h2>
+        <ul>                                                       
+          <li><b>Etiketlemiyoruz, destekliyoruz.</b> Amacımız öğrenme güçlüğü yaşayan bireyleri etiketlemek değil, öğrenme süreçlerini desteklemektir.</li>  
+          <li><b>Tanı koymuyoruz.</b> Platformdaki hiçbir sonuç kesin tanı değildir ve uzman değerlendirmesinin yerini alamaz.</li>
+          <li><b>Gizliliğe önem veriyoruz.</b> Kişisel veriler en aza indirilir;yazdıkların sunucuya gönderilmez,yalnızca kendi tarayıcında saklanır.</li>
+          <li><b>Herkes için erişilebilir olmayı hedefliyoruz.</b> Yazı boyutunu değiştirme ve sesli okuma gibi araçlar her sayfada bulunur.</li>
+        </ul>
+      </section>
+      
+      <section>
+        <h2>Görüş ve Öneri</h2>
+        <p><small><p><small>Yazdıkların sunucuya gönderilmez; yalnızca bu tarayıcıda (localStorage) saklanır ve sayfayı yenilesen de listede kalır.</small></p></small></p>
+        <form id="gorusFormu" novalidate>
+          <p>Ad Soyad:<br><input type="text" id="gorusAd"></p>
+          <p>E-posta:<br><input type="email" id="gorusEposta"></p>
+          <p>Mesaj (10-300 karakter):<br><textarea id="gorusMesaj" rows="4" cols="40"></textarea></p>
+          <button type="submit">Gönder</button>
+        </form>
+        <p id="gorusDurum" role="status"></p>
+        <h3>Gönderilen görüşler</h3>
+        <ul id="gorusListesi"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

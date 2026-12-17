@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bilgilendirme | Gelişim Kılavuzu</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>
+      <h1>Gelişim Kılavuzu</h1>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">
+      Görünüm:
+      <button id="btnKucult">A-</button>
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">
+
+      <section>
+        <h2>Bilgilendirme</h2>
+        <p>Bu sayfa genel farkındalık içindir ve tanı koymaz. Bir endişeniz varsa bir uzmana (rehberlik servisi, çocuk psikiyatrisi, psikolog gibi) başvurun.</p>
+      </section>
+
+      <article id="disleksi">
+        <h2>Disleksi</h2>
+        <p>Disleksi, okuma ve yazma becerilerinde (harfleri ayırt etme, kelimeleri doğru ve akıcı okuma, yazım) güçlük yaşanmasıyla ilişkili özgül bir öğrenme alanıdır. Zeka düzeyiyle ilgili değildir.</p>
+
+        <details>                                                                     <!--details ve summary tıklayınca açılıp kapanan bölüm ve görünen başlık-->
+          <summary>Hangi belirtiler görülebilir?</summary>
+          <ul>                                                                        <!--ul, madde işaretli sırasız liste oluşturur-->
+            <li>Harfleri ve sesleri eşleştirmekte zorlanma</li>                       <!--li, her bir liste öğesidir-->
+            <li>Okurken yavaşlık, satır veya kelime atlama</li>
+            <li>Benzer harfleri karıştırma (örneğin b ve d)</li>
+            <li>Yazım hataları</li>
+          </ul>
+          <p>Bu belirtiler tek başına disleksi olduğu anlamına gelmez.</p>
+        </details>
+
+        <details>
+          <summary>Nasıl destek olunabilir?</summary>
+          <ul>
+            <li>Kısa, net yönergeler vermek ve görsel desteklerden yararlanmak</li>
+            <li>Büyük yazı ve geniş satır aralığı kullanmak</li>
+            <li>Sesli okuma ve tekrar etkinlikleriyle çalışmak</li>
+            <li>Hataları değil çabayı takdir etmek</li>
+          </ul>
+        </details>
+        <p><a href="disleksi.html">Disleksi etkinliklerine git</a></p>
+      </article>
+
+      <article id="diskalkuli">
+        <h2>Diskalkuli</h2>
+        <p>Diskalkuli, sayıları anlama, sayı hissi ve matematik işlemlerinde güçlük yaşanmasıyla ilişkili özgül bir öğrenme alanıdır. Doğru yöntemler ve bol tekrarla destek sağlanabilir.</p>
+
+        <details>
+          <summary>Hangi belirtiler görülebilir?</summary>
+          <ul>
+            <li>Sayıları tanımakta ve sıralamakta zorlanma</li>
+            <li>Hangi sayının büyük olduğuna karar vermekte güçlük</li>
+            <li>Temel işlemleri ezberlemekte zorlanma</li>
+            <li>Saat okuma veya para hesaplamada güçlük</li>
+          </ul>
+          <p>Bu belirtiler tek başına diskalkuli olduğu anlamına gelmez.</p>
+        </details>
+
+        <details>
+          <summary>Nasıl destek olunabilir?</summary>
+          <ul>
+            <li>Somut nesneler ve resimlerle sayıları göstermek</li>
+            <li>İşlemleri küçük adımlara bölmek</li>
+            <li>Oyunlarla ve günlük hayat örnekleriyle çalışmak</li>
+            <li>Acele ettirmeden zaman tanımak</li>
+          </ul>
+        </details>
+        <p>Diskalkuli için bu platformda yapay zeka tahmini yapılmaz; yalnızca eğitim etkinlikleri sunulur.</p>
+        <p><a href="diskalkuli.html">Diskalkuli etkinliklerine git</a></p>
+      </article>
+
+      <section>
+        <h2>Kaynaklar</h2>
+        <ul>
+          <li>Milli Eğitim Bakanlığı - Özel Eğitim ve Rehberlik Merkezi</li>
+          <li>Disleksi Öğrenme Güçlüğü Derneği</li>
+          <li>TÜBİTAK - Öğrenme Güçlükleri Hakkında Bilgilendirici Yayınlar</li>
+          <li>UNICEF - Eğitimde Fırsat Eşitliği</li>
+        </ul>
+        <p><small>Not: Kaynak listesi proje sürecinde kontrol edilip tamamlanacaktır.</small></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

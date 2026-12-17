@@ -1,0 +1,133 @@
+body {
+    font-family: Verdana, Arial, sans-serif;   
+    line-height: 1.8;                          
+    background-color: #fdf6e3;               
+    color: #222222;                          
+    margin: 0;                               
+}
+
+
+
+header {
+    background-color: #326458;
+    color: white;
+    padding: 15px 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+
+nav a{
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+#araclar {
+    background-color: #bedfe4;
+    padding: 10px 20px;
+}
+
+
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section, article {
+    background-color: white;
+    border: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+a {
+    color: #143e49;
+}
+
+
+
+button {
+    font-size: 1em;
+    background-color: #52ab98;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    margin: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2b7776;
+}
+
+button:focus {
+    outline: 3px solid #f54e90;
+}
+
+
+
+input, select, textarea {
+    font-size: 1em;
+    padding: 6px;
+    border: 1px solid #facccc;
+    border-radius: 4px;
+}
+
+
+
+ol li {
+    margin-bottom: 12px;
+}
+
+
+
+.basari {
+    color: green;
+    font-weight: bold;
+}
+
+
+
+.silButonu {
+    background-color: crimson;
+}
+
+.silButonu:hover {
+    background-color: darkred;
+}
+
+
+
+footer {
+    background-color: #2b7776;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: white;
+}
+
+
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin-bottom: 6px;
+    }
+}

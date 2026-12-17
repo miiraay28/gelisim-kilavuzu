@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Diskalkuli Etkinlikleri | Gelişim Kılavuzu</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>
+      <h1>Gelişim Kılavuzu</h1>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">
+      Görünüm:
+      <button id="btnKucult">A-</button>
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">
+
+      <section>
+        <h2>Diskalkuli Etkinlikleri</h2>
+        <p>Sayılarla rahat rahat çalışalım. Süre yok, yanlış yapmak serbest! Her sorunun yanında doğru cevabı göreceksin. Bu etkinlikler tanı aracı değildir.</p>
+      </section>
+
+      <article>
+        <h2>Etkinlik 1: Hangi sayı büyük?</h2>
+        <p>Büyük olan sayıyı seç.</p>
+        <p><small>Amaç: Sayıların büyüklüğünü karşılaştırmayı (sayı hissini) çalışmak.</small></p>
+        <ol data-grup="diskalkuli">
+          <li data-dogru="12">7 ya da 12 ? <button>7</button> <button>12</button> <span></span></li>
+          <li data-dogru="15">15 ya da 9 ? <button>15</button> <button>9</button> <span></span></li>
+          <li data-dogru="18">4 ya da 18 ? <button>4</button> <button>18</button> <span></span></li>
+          <li data-dogru="20">20 ya da 13 ? <button>20</button> <button>13</button> <span></span></li>
+          <li data-dogru="8">8 ya da 3 ? <button>8</button> <button>3</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 2: Toplama</h2>
+        <p>İşlemin sonucunu seç.</p>
+        <p><small>Amaç: Küçük sayılarla toplama işlemini çalışmak.</small></p>
+        <ol data-grup="diskalkuli">
+          <li data-dogru="7">3 + 4 = ? <button>6</button> <button>7</button> <button>8</button> <span></span></li>
+          <li data-dogru="11">5 + 6 = ? <button>12</button> <button>11</button> <button>10</button> <span></span></li>
+          <li data-dogru="10">8 + 2 = ? <button>9</button> <button>11</button> <button>10</button> <span></span></li>
+          <li data-dogru="14">7 + 7 = ? <button>15</button> <button>14</button> <button>13</button> <span></span></li>
+          <li data-dogru="14">9 + 5 = ? <button>13</button> <button>15</button> <button>14</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 3: Çıkarma</h2>
+        <p>İşlemin sonucunu seç.</p>
+        <p><small>Amaç: Küçük sayılarla çıkarma işlemini çalışmak.</small></p>
+        <ol data-grup="diskalkuli">
+          <li data-dogru="5">8 - 3 = ? <button>4</button> <button>5</button> <button>6</button> <span></span></li>
+          <li data-dogru="4">10 - 6 = ? <button>4</button> <button>3</button> <button>5</button> <span></span></li>
+          <li data-dogru="7">12 - 5 = ? <button>8</button> <button>6</button> <button>7</button> <span></span></li>
+          <li data-dogru="6">15 - 9 = ? <button>6</button> <button>5</button> <button>7</button> <span></span></li>
+          <li data-dogru="7">14 - 7 = ? <button>7</button> <button>6</button> <button>8</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 4: Eksik sayıyı bul</h2>
+        <p>Sıradaki boşluğa gelecek sayıyı seç.</p>
+        <p><small>Amaç: Sayıların sırasını ve basit sayı örüntülerini fark etmeyi çalışmak.</small></p>
+        <ol data-grup="diskalkuli">
+          <li data-dogru="4">2, 3, _, 5 <button>3</button> <button>4</button> <button>6</button> <span></span></li>
+          <li data-dogru="7">6, _, 8, 9 <button>7</button> <button>5</button> <button>10</button> <span></span></li>
+          <li data-dogru="13">10, 11, 12, _ <button>14</button> <button>13</button> <button>12</button> <span></span></li>
+          <li data-dogru="14">_, 15, 16, 17 <button>13</button> <button>14</button> <button>18</button> <span></span></li>
+          <li data-dogru="8">4, 6, _, 10 <button>7</button> <button>9</button> <button>8</button> <span></span></li>
+        </ol>
+      </article>
+
+      <article>
+        <h2>Etkinlik 5: Kaç tane var?</h2>
+        <p>Resimleri say ve doğru sayıyı seç.</p>
+        <p><small>Amaç: Nesnelerin miktarını sayıyla eşleştirmeyi çalışmak.</small></p>
+        <ol data-grup="diskalkuli">
+          <li data-dogru="4">⭐⭐⭐⭐ <button>3</button> <button>4</button> <button>5</button> <span></span></li>
+          <li data-dogru="3">🍎🍎🍎 <button>2</button> <button>4</button> <button>3</button> <span></span></li>
+          <li data-dogru="6">🐟🐟🐟🐟🐟🐟 <button>5</button> <button>7</button> <button>6</button> <span></span></li>
+          <li data-dogru="2">⚽⚽ <button>3</button> <button>2</button> <button>1</button> <span></span></li>
+          <li data-dogru="7">🌸🌸🌸🌸🌸🌸🌸 <button>8</button> <button>6</button> <button>7</button> <span></span></li>
+        </ol>
+      </article>
+
+      <p><a href="bilgi.html">Diskalkuli hakkında bilgi</a></p>
+    </main>
+
+    <footer>
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

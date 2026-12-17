@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Risk Değerlendirme | Gelişim Kılavuzu</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>
+      <h1>Gelişim Kılavuzu</h1>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">
+      Görünüm:
+      <button id="btnKucult">A-</button>
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">
+
+      <section>
+        <h2>Disleksi Risk Değerlendirmesi (Deneysel)</h2>
+        <p><b>Önemli:</b> Bu sonuç tanı değildir ve uzman değerlendirmesinin yerini almaz. Model, Kaggle'daki "Predicting Risk of Dyslexia - PLOS ONE" veri setine dayanır. Bu veri seti İspanyolca konuşan katılımcılardan toplanmıştır ve Türkiye'deki kullanıcıları temsil etmeyebilir. Girdiğin bilgiler kaydedilmez.</p>
+      </section>
+
+      <section>
+        <h2>Form</h2>
+        <p><small>Form, veri setindeki Age, Gender ve Otherlang alanlarını içerir. Ek olarak disleksi etkinliklerindeki yanlış cevap oranı kullanılır.</small></p>
+
+        <p id="etkinlikOzet"></p>                                                              <!--etkinlik sonuçlarının yazılacağı yer-->
+        <a href="disleksi.html">Disleksi etkinliklerine git</a>
+        <button type="button" id="btnSonucSifirla">Etkinlik sonuçlarını sıfırla</button>
+
+        <form id="riskFormu" novalidate>
+        <p>Yaş (7-17):<br>
+          <input type="number" id="yas" min="7" max="17"> <span id="yasMesaj"></span></p>      <!--sayı giriş kutusu; max ve min değerleriyle sınırlandırıldı-->
+
+        <p>Cinsiyet:<br>
+          <select id="cinsiyet">                                                               <!--açılır liste-->
+            <option value="">Seçiniz</option>                                                  <!--ve seçenekleri-->
+            <option value="kadin">Kadın</option>
+            <option value="erkek">Erkek</option>                                               <!--value, seçilince JS'in okuyacağı değer-->
+          </select></p>
+
+        <p>Ana dilin dışında başka bir dil biliyor musun?<br>
+          <select id="digerDil">
+            <option value="">Seçiniz</option>
+            <option value="evet">Evet</option>
+            <option value="hayir">Hayır</option>
+          </select></p>
+
+        <button type="submit">Değerlendir</button>
+        </form>
+        <p id="durumMesaji" role="status"></p>
+        <section id="sonuc"></section>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+    
+    <script src="model.js"></script>
+    <script src="script.js"></script>
+    
+  </body>
+</html>

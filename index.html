@@ -1,0 +1,70 @@
+<!DOCTYPE html>                                                                        <!--tarayıcıya bu sayfanın modern HTML sayfası olduğunu söyler-->
+<html lang="tr">                                                                       <!--sayfanın dilini Türkçe yapar-->
+  <head>
+    <meta charset="UTF-8">                                                             <!--Türkçe karakter ve özel karakterleri doğru gösterir-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">               <!--sayfanın diğer ekranlarda da düzgün açılmasını sağlar-->
+    <title>Ana Sayfa | Gelişim Kılavuzu</title>                                        <!--tarayıcıda gözüken sayfa başlığıdır-->
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+    <header>                                                                           <!--sayfanın üst bölümü-->
+      <h1>Gelişim Kılavuzu</h1>                                                        <!--h1, en büyük başlıktır-->
+      <nav>                                                                            <!--nav, gezinti menüsüdür, sayfalara giden linkleri içeriyor-->
+        <a href="index.html">Ana Sayfa</a>                                             <!--a, tıklanınca açılan link; href, gidilecek yer-->
+        <a href="bilgi.html">Bilgilendirme</a>
+        <a href="disleksi.html">Disleksi Etkinlikleri</a>
+        <a href="diskalkuli.html">Diskalkuli Etkinlikleri</a>
+        <a href="risk.html">Risk Değerlendirme</a>
+      </nav>
+    </header>
+
+    <section id="araclar" aria-label="Erişilebilirlik seçenekleri">                    <!--section, konu başlıklı bir bölüm.Burada araçlar için kullanılır-->
+      Görünüm:
+      <button id="btnKucult">A-</button>                                               <!--button, tıklanabilir buton yapar-->
+      <button id="btnBuyut">A+</button>
+      <button id="btnSesliOku">🔊 Sesli Oku</button>
+      <button id="btnDurdur">Durdur</button>
+      <button id="btnSifirla">Sıfırla</button>
+    </section>
+
+    <main id="icerik">                                                                 <!--main, sayfanın asıl içeriğidir-->
+
+      <section id="slider">                                          
+        <h2 id="slaytBaslik"></h2>
+        <p id="slaytYazi"></p>                                                         <!--p, paragraf için kullanılır-->
+        <button id="btnOnceki">‹ Önceki</button>
+        <button id="btnSonraki">Sonraki ›</button>
+      </section>
+
+      <article>                                                                        <!--article, kendi başına anlamlı bağımsız içerik.Burada bilgi yazıları içindir-->
+        <h2>Disleksi nedir?</h2>
+        <p>Disleksi, okuma ve yazma becerilerinde güçlük yaşanmasıyla ilişkili özgül bir öğrenme alanıdır. Zeka ile ilgili değildir; doğru destekle öğrenme süreci kolaylaşır.</p>
+        <a href="bilgi.html#disleksi">Daha fazla bilgi</a>
+        <a href="disleksi.html">Etkinliklere git</a>
+      </article>
+
+      <article>
+        <h2>Diskalkuli nedir?</h2>
+        <p>Diskalkuli, sayıları anlama ve matematik becerilerinde güçlük yaşanmasıyla ilişkili özgül bir öğrenme alanıdır. Görsel ve oyunlaştırılmış çalışmalar destekleyici olabilir.</p>
+        <a href="bilgi.html#diskalkuli">Daha fazla bilgi</a>
+        <a href="diskalkuli.html">Etkinliklere git</a>
+      </article>
+
+      <article>
+        <h2>Disleksi Risk Değerlendirmesi (Deneysel)</h2>
+        <p>Kaggle'daki "Predicting Risk of Dyslexia - PLOS ONE" veri setiyle eğitilen model, destekleyici bir risk sınıflandırması sunar.</p>
+        <p><b>Önemli:</b> Sonuç kesin tanı değildir ve uzman değerlendirmesinin yerini almaz. Diskalkuli için yapay zeka tahmini yapılmaz.</p>
+        <a href="risk.html">Değerlendirmeye başla</a>
+      </article>
+    </main>
+
+    <footer>                                                                           <!--footer, alt bölümdür-->                                                           
+      <p>© 2026 Gelişim Kılavuzu | Miraysu Alver Tarafından Hazırlanmıştır</p>
+      <p>Bu platform eğitim amaçlıdır; tanı koymaz.</p>
+      <p><a href="hakkimizda.html">Hakkımızda</a> | İletişim: ornek@mail.com</p>
+    </footer>
+
+    <script src="script.js"></script>                                                  <!--script, JS dosyasını sayfaya bağlar-->
+  </body>                                                                              <!--bağlanma satırı eklenmediğinde hiçbir buton çalışmaz-->
+</html>
